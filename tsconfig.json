@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "target": "es2020",
+    "moduleResolution": "node",
+    "noEmit": true
+  },
+  "files": [
+    "src/contracts/nep-171.ts",
+    "sandbox-test/src/test-token-receiver.ts",
+    "sandbox-test/src/test-approval-receiver.ts",
+    "src/deploy/contract.ts",
+    "src/lib/access/ownable.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ],
+}

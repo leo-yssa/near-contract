@@ -1,0 +1,19 @@
+
+node_modules
+.env.dev
+.env.prod
+build
+typechain
+typechain-types
+dist
+.env.mainnet
+.env.testnet
+sandbox-test/run/*
+
+#Hardhat files
+cache
+artifacts
+
+/.idea/
+.npmrc
+yarn-error.log

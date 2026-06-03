@@ -1,0 +1,22 @@
+{
+  "name": "erc-721",
+  "version": "1.0.0",
+  "license": "(MIT AND Apache-2.0)",
+  "type": "module",
+  "scripts": {
+    "build:nft": "run-s build:nft-*",
+    "build:nft-contract": "near-sdk-js build src/contracts/nep-171.ts build/nft-contract.wasm",
+    "build:nft-receiver": "near-sdk-js build sandbox-test/src/test-token-receiver.ts build/nft-receiver.wasm",
+    "build:nft-approval-receiver": "near-sdk-js build sandbox-test/src/test-approval-receiver.ts build/nft-approval-receiver.wasm",
+    "build:deploy-contract": "near-sdk-js build src/deploy/contract.ts build/deploy-contract.wasm",
+    "test": "ava sandbox-test/*.ava.js"
+  },
+  "dependencies": {
+    "near-sdk-js": "2.0.0"
+  },
+  "devDependencies": {
+    "ava": "^6.1.3",
+    "near-workspaces": "^3.5.0",
+    "typescript": "^5.4.5"
+  }
+}
